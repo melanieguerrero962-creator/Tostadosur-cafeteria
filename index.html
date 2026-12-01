@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tostado Sur | Cafetería de Especialidad y Tostaduría Local</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* LOGO TOSTADO SUR */
+        .brand-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            background-color: rgba(200, 138, 138, 0.18);
+            border: 1.5px solid var(--rosa-viejo);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--rosa-oscuro);
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .brand-logo:hover .brand-icon {
+            transform: rotate(-8deg);
+            background-color: var(--rosa-viejo);
+            color: #FFF;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.05;
+        }
+
+        .brand-title {
+            font-family: 'Fraunces', serif;
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: var(--texto-principal);
+            letter-spacing: -0.4px;
+        }
+
+        .brand-title span {
+            color: var(--rosa-oscuro);
+        }
+
+        .brand-subtitle {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--verde-oscuro);
+            margin-top: 2px;
+        }
+
+        /* SECCIÓN PASTELERÍA */
+        .bakery-section {
+            background-color: rgba(163, 184, 153, 0.18);
+            border-top: 1px solid var(--borde-suave);
+            border-bottom: 1px solid var(--borde-suave);
+        }
+
+        .badge-rosa {
+            display: inline-block;
+            background-color: rgba(200, 138, 138, 0.22);
+            color: var(--rosa-oscuro);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 0.6rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="brand-logo" aria-label="Inicio Tostado Sur">
+                <div class="brand-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <ellipse cx="12" cy="12" rx="7" ry="10" transform="rotate(25 12 12)"/>
+                        <path d="M15.5 4.5C13 8.5 11 15.5 8.5 19.5"/>
+                        <path d="M18 3v3M16.5 4.5h3"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">Tostado <span>Sur</span></span>
+                    <span class="brand-subtitle">Café &amp; Tostaduría</span>
+                </div>
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="carta.html">Carta</a></li>
+                    <li><a href="tostaduria.html">Tostaduría</a></li>
+                    <li><a href="espacio.html">El Espacio</a></li>
+                    <li><a href="contacto.html">Contacto y Reservas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- BIENVENIDA Y MINI DESCRIPCIÓN -->
+        <section class="container hero">
+            <div>
+                <span class="badge">Tostaduría local · Hecho con calma</span>
+                <h1>Café de especialidad tostado en casa y vitrina artesanal.</h1>
+                <p>
+                    En <strong>Tostado Sur</strong> creemos en el café honesto, cercano y sin complicaciones. Seleccionamos granos de origen de temporada, los tostamos semanalmente en pequeños lotes en nuestro local y los acompañamos con pastelería horneada cada mañana.
+                </p>
+                <div class="hero-actions">
+                    <a href="carta.html" class="btn btn-primary">Ver Carta Completa</a>
+                    <a href="contacto.html#ubicacion" class="btn btn-secondary">Ubicación y Horarios</a>
+                </div>
+            </div>
+            <div>
+                <img src="imagenes/Café acogedor con latte y granos de café.png" alt="Preparación de café en Tostado Sur" class="hero-img">
+            </div>
+        </section>
+
+        <!-- CAFÉS DESTACADOS -->
+        <section class="container">
+            <div class="section-header">
+                <h2>Cafés Destacados</h2>
+                <p>Los favoritos de nuestra barra esta semana. Disponibles para disfrutar en salón o llevar en grano recién tostado.</p>
+            </div>
+
+            <div class="grid-3">
+                <article class="card">
+                    <span class="card-tag">Espresso de la Casa</span>
+                    <h3>Huila El Mirador (Colombia)</h3>
+                    <p>Proceso lavado de altura. Un espresso redondo, dulce y con cuerpo sedoso, ideal tanto solo como base para bebidas con leche.</p>
+                    <p class="flavor-notes">Notas: Caramelo blando, mandarina dulce y almendra.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card-tag">Filtrado de Origen</span>
+                    <h3>Guji Uraga (Etiopía)</h3>
+                    <p>Secado natural al sol. Extracción limpia y aromática recomendada en V60 o Kalita para apreciar su perfil frutal.</p>
+                    <p class="flavor-notes">Notas: Jazmín, durazno maduro y miel silvestre.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card-tag">Especial de la Barra</span>
+                    <h3>Flat White Pistacho &amp; Miel</h3>
+                    <p>Doble ristretto de nuestro lote sur con leche texturizada cremosa y un toque sutil de pasta pura de pistacho tostado.</p>
+                    <p class="flavor-notes">Notas: Cacao con leche, pistacho y textura aterciopelada.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- LO MÁS ELEGIDO DE PASTELERÍA Y SALADOS -->
+        <section class="bakery-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Los Más Elegidos de Nuestra Vitrina</h2>
+                    <p>Recetas dulces y saladas elaboradas con ingredientes nobles, pensadas para acompañar tu taza favorita a cualquier hora.</p>
+                </div>
+
+                <div class="grid-3">
+                    <article class="card">
+                        <span class="badge-rosa">Dulce · El #1 de la mañana</span>
+                        <h3>Rol de Cardamomo y Pistacho</h3>
+                        <p>Masa brioche hojaldrada horneada temprano, bañada en un glaseado suave de vainilla y lluvia de pistachos tostados.</p>
+                        <p class="flavor-notes">Ideal con: Espresso doble o Cortado · $3.200</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="badge-rosa">Dulce · Clásico de la tarde</span>
+                        <h3>Budín Húmedo de Limón y Amapola</h3>
+                        <p>Bizcocho húmedo de mantequilla de campo y ralladura de limón sutil con glaseado cítrico.</p>
+                        <p class="flavor-notes">Ideal con: Filtrado V60 · $2.900</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="badge-rosa">Salado · Favorito del brunch</span>
+                        <h3>Tostada de Masa Madre, Palta y Huevo</h3>
+                        <p>Rebanada gruesa de pan de fermentación lenta, palta laminada, huevo pochado, semillas tostadas y aceite de oliva.</p>
+                        <p class="flavor-notes">Ideal con: Flat White o Latte · $5.800</p>
+                    </article>
+                </div>
+
+                <div style="text-align: center; margin-top: 2.5rem;">
+                    <a href="carta.html" class="btn btn-secondary">Explorar toda la pastelería y salados</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- INVITACIÓN DIRECTA AL LOCAL -->
+        <section class="container">
+            <div class="highlight-banner">
+                <h2>Ven a conocernos sin prisa</h2>
+                <p style="max-width: 600px; margin: 0.8rem auto 1.8rem auto; color: var(--texto-suave);">
+                    Te esperamos en <strong>Calle Los Aromos 428</strong> de martes a domingo. Puedes revisar nuestra disponibilidad, pedir café en grano o reservar tu mesa directamente desde nuestra web.
+                </p>
+                <div class="hero-actions" style="justify-content: center;">
+                    <a href="espacio.html" class="btn btn-secondary">Ver el Salón y Patio</a>
+                    <a href="contacto.html" class="btn btn-primary">Reservar o Consultar</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h4>Tostado Sur</h4>
+                <p>Cafetería de especialidad y tostaduría local. Tostamos con respeto por el origen y servimos con cercanía de barrio.</p>
+            </div>
+            <div>
+                <h4>Secciones</h4>
+                <ul>
+                    <li><a href="carta.html">Carta de Café y Pastelería</a></li>
+                    <li><a href="tostaduria.html">Nuestra Tostaduría</a></li>
+                    <li><a href="espacio.html">El Espacio</a></li>
+                    <li><a href="contacto.html">Contacto y Reservas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Visítanos</h4>
+                <p>Calle Los Aromos 428</p>
+                <p>Mar - Vie: 08:30 a 19:30 hrs</p>
+                <p>Sáb - Dom: 09:30 a 20:00 hrs</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Tostado Sur · Cafetería y Tostaduría Local.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

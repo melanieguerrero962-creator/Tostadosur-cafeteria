@@ -1,0 +1,417 @@
+/* IMPORTACIÓN DE TIPOGRAFÍAS DE GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&display=swap');
+
+/* VARIABLES DE PALETA DE COLORES */
+:root {
+    --beige-fondo: #F5EFE6;
+    --beige-tarjeta: #FAF7F2;
+    --rosa-viejo: #C88A8A;
+    --rosa-oscuro: #A86B6B;
+    --verde-pistacho: #A3B899;
+    --verde-oscuro: #78906E;
+    --texto-principal: #3A322D;
+    --texto-suave: #6B5E55;
+    --borde-suave: #E2D7C8;
+}
+
+/* RESET Y ESTILOS BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--beige-fondo);
+    color: var(--texto-principal);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    border-radius: 12px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* NAVEGACIÓN */
+header {
+    background-color: var(--beige-tarjeta);
+    border-bottom: 1px solid var(--borde-suave);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 0;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo {
+    font-size: 1.6rem;
+    color: var(--texto-principal);
+    letter-spacing: -0.5px;
+}
+
+.logo span {
+    color: var(--rosa-viejo);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.8rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--rosa-oscuro);
+    border-bottom-color: var(--rosa-viejo);
+}
+
+/* BOTONES */
+.btn {
+    display: inline-block;
+    padding: 0.85rem 1.8rem;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--rosa-viejo);
+    color: #FFF;
+}
+
+.btn-primary:hover {
+    background-color: var(--rosa-oscuro);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--verde-pistacho);
+    color: var(--texto-principal);
+}
+
+.btn-secondary:hover {
+    background-color: var(--verde-oscuro);
+    color: #FFF;
+    transform: translateY(-2px);
+}
+
+/* HERO SECTION (INICIO) */
+.hero {
+    padding: 4.5rem 0;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(163, 184, 153, 0.35);
+    color: var(--texto-principal);
+    padding: 0.35rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1.2rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: var(--texto-suave);
+    margin-bottom: 2rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero-img {
+    height: 440px;
+    width: 100%;
+    object-fit: cover;
+    box-shadow: 14px 14px 0px var(--verde-pistacho);
+}
+
+/* SECCIONES GENERALES */
+section {
+    padding: 4rem 0;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 3rem auto;
+}
+
+.section-header h2 {
+    font-size: 2.2rem;
+    margin-bottom: 0.8rem;
+}
+
+.section-header p {
+    color: var(--texto-suave);
+}
+
+/* TARJETAS Y GRIDS */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 2rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 2.5rem;
+}
+
+.card {
+    background-color: var(--beige-tarjeta);
+    border: 1px solid var(--borde-suave);
+    border-radius: 16px;
+    padding: 1.8rem;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card-tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 700;
+    color: var(--rosa-oscuro);
+    margin-bottom: 0.5rem;
+}
+
+.card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.6rem;
+}
+
+.card p {
+    color: var(--texto-suave);
+    font-size: 0.95rem;
+}
+
+/* ESTILOS DE CARTA / MENÚ */
+.menu-category {
+    margin-bottom: 3.5rem;
+}
+
+.menu-category-title {
+    font-size: 1.7rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--rosa-viejo);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu-item {
+    background-color: var(--beige-tarjeta);
+    border: 1px solid var(--borde-suave);
+    border-radius: 12px;
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.menu-item-header h3 {
+    font-size: 1.15rem;
+}
+
+.price {
+    font-weight: 700;
+    color: var(--rosa-oscuro);
+    white-space: nowrap;
+}
+
+.flavor-notes {
+    font-size: 0.85rem;
+    color: var(--verde-oscuro);
+    font-weight: 500;
+    margin-top: 0.6rem;
+}
+
+/* TABLA COMPARATIVA TOSTADURÍA */
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--beige-tarjeta);
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--borde-suave);
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 1.1rem 1.4rem;
+    text-align: left;
+    border-bottom: 1px solid var(--borde-suave);
+}
+
+.comparison-table th {
+    background-color: var(--verde-pistacho);
+    color: var(--texto-principal);
+    font-family: 'Fraunces', serif;
+}
+
+.comparison-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* BLOQUE DESTACADO */
+.highlight-banner {
+    background-color: rgba(200, 138, 138, 0.16);
+    border: 1px solid var(--rosa-viejo);
+    border-radius: 20px;
+    padding: 3rem;
+    text-align: center;
+}
+
+/* FORMULARIO DE CONTACTO */
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+    font-size: 0.92rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--borde-suave);
+    border-radius: 10px;
+    background-color: #FFF;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    color: var(--texto-principal);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--rosa-viejo);
+}
+
+/* FOOTER */
+footer {
+    margin-top: auto;
+    background-color: var(--texto-principal);
+    color: var(--beige-fondo);
+    padding: 3rem 0 2rem 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-grid h4 {
+    font-family: 'Fraunces', serif;
+    color: var(--rosa-viejo);
+    margin-bottom: 0.8rem;
+}
+
+.footer-grid p, .footer-grid li {
+    font-size: 0.9rem;
+    color: #D8CFC4;
+    list-style: none;
+    margin-bottom: 0.4rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(245, 239, 230, 0.15);
+    font-size: 0.85rem;
+    color: #B8AEA2;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 2.5rem 0;
+    }
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+    .hero-img {
+        height: 300px;
+    }
+    .highlight-banner {
+        padding: 2rem 1.2rem;
+    }
+}
